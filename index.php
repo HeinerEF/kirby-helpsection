@@ -1,16 +1,17 @@
 <?php
       // site\plugins\heineref_helpsection\index.php
-      //
-      // last update 2026-12-13 by HeinerEF (correcting line indentation)
-      // update      2026-10-03 by HeinerEF (new plugin structure by Nico)
-      // update      2026-06-21 by HeinerEF (panel view buttons)
-      // update      2025-10-17 by HeinerEF
-      // update      2025-10-06 by HeinerEF
-      // update      2025-09-28 by HeinerEF
-      // update      2025-09-14 by HeinerEF
-      // update      2025-09-05 by HeinerEF
-      // update      2025-08-18 to 2025-08-08 by HeinerEF
-      // update      2025-07-27               by HeinerEF
+/**
+ * last update 2026-12-13 by HeinerEF (correcting line indentation)
+ * update      2026-10-03 by HeinerEF (new plugin structure by Nico)
+ * update      2026-06-21 by HeinerEF (panel view buttons)
+ * update      2025-10-17 by HeinerEF
+ * update      2025-10-06 by HeinerEF
+ * update      2025-09-28 by HeinerEF
+ * update      2025-09-14 by HeinerEF
+ * update      2025-09-05 by HeinerEF
+ * update      2025-08-18 to 2025-08-08 by HeinerEF
+ * update      2025-07-27               by HeinerEF
+ */
 
 namespace heineref\helpsection;
 
