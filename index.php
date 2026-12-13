@@ -1,6 +1,10 @@
 <?php
       // site\plugins\heineref_helpsection\index.php
 /**
+ * Helpsection
+ *
+ * This multilingual Kirby Plugin allows Panel users to display help how to work in the Panel, which can be called up directly in the Panel by clicking on the question-mark-icon in the Panel menu on the left.
+ *
  * last update 2026-12-13 by HeinerEF (correcting line indentation)
  * update      2026-10-03 by HeinerEF (new plugin structure by Nico)
  * update      2026-06-21 by HeinerEF (panel view buttons)
@@ -22,7 +26,7 @@ use Kirby\Filesystem\Dir;
 use Kirby\Filesystem\F;
 use Kirby\Toolkit\A;
 
-/* dump translations:
+/* dump translations at the top of the webpage for development purposes:
 var_dump(
   A::keyBy(A::map(
     Dir::read(__DIR__ . '/translations'),
@@ -176,6 +180,7 @@ Kirby::plugin(
                 /* */
               }
             ],
+
             [
               'pattern' => 'helpsection/(:all)',
               'action'  => function ($slug) {
