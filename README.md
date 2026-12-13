@@ -89,7 +89,9 @@ All options require **`HeinerEF.helpsection.`** as prefix.
 
 This plugin was built using **Kirby 5.x**. 
 
-It will not work on earlier versions. Therefor look at https://github.com/amteich/kirby-helpsection
+It does not work with earlier or later versions. 
+
+For **Kirby 3.x or 4.x**, please visit https://github.com/amteich/kirby-helpsection
 
 ## Disclaimer
 
