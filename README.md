@@ -10,7 +10,7 @@ This plugin "**Helpsection**" allows users to access detailed explanations of Pa
 Users who are logged into the Panel can access the content, which can be called up directly in the Panel by clicking on the *question-mark-icon* in the Panel menu on the left, which is highlighted in white in the above visible image.
 
 Due to changes in Kirby version **5.0**, the *previously* created versions of this plugin are no longer usable, which I used on all websites I developed before to provide detailed input help in the Panel.
-Therefore, I have created a new plugin version that is compatible with Kirby version 5.x and possibly higher versions.
+Therefore, I have created a new plugin version that is compatible with Kirby version 5.x but not for higher versions.
 
 This plugin displays the contents of the Helpsection on *multilingual websites* in the current **input language** of the Panel user in the panel, if this language is available in the content at "**/content/helpsection**". When the input language is changed, the user usually has to refresh the help section.
 
