@@ -1,7 +1,8 @@
 <?php
       // site\plugins\heineref_helpsection\index.php
       //
-      // last update 2026-10-03 by HeinerEF (new plugin structure by Nico)
+      // last update 2026-12-13 by HeinerEF (correcting line indentation)
+      // update      2026-10-03 by HeinerEF (new plugin structure by Nico)
       // update      2026-06-21 by HeinerEF (panel view buttons)
       // update      2025-10-17 by HeinerEF
       // update      2025-10-06 by HeinerEF
@@ -24,11 +25,11 @@ use Kirby\Toolkit\A;
 var_dump(
   A::keyBy(A::map(
     Dir::read(__DIR__ . '/translations'),
-      fn($file) => A::merge(
-         ['lang' => F::name($file),],
-         Yaml::decode(Data::read(__DIR__ . '/translations/' . $file)))
-                 ), 'lang')
-        );
+    fn($file) => A::merge(
+      ['lang' => F::name($file),],
+      Yaml::decode(Data::read(__DIR__ . '/translations/' . $file)))
+  ), 'lang')
+);
 /* */
 
 Kirby::plugin(
@@ -44,7 +45,9 @@ Kirby::plugin(
         ]
       ];
     },
+  
     'api' => include __DIR__ . '/includes/api.php',
+  
     'templates' => [ // working only for the panel
       'doc'             => __DIR__ . '/templates/doc.php',
       'docindex'        => __DIR__ . '/templates/docindex.php',
@@ -52,6 +55,7 @@ Kirby::plugin(
       'cheatsheet_item' => __DIR__ . '/templates/cheatsheet_item.php',
       'cheatsheet_info' => __DIR__ . '/templates/cheatsheet_info.php',
     ],
+  
     'blueprints' => [ // look also at: "/site/blueprints/pages", which overwrite the following files
       'pages/doc'             => __DIR__ . '/blueprints/docindex.yml', // file 'doc.yml' is not available !
       'pages/docindex'        => __DIR__ . '/blueprints/docindex.yml',
@@ -59,13 +63,16 @@ Kirby::plugin(
       'pages/cheatsheet_item' => __DIR__ . '/blueprints/cheatsheet_item.yml',
       'pages/cheatsheet_info' => __DIR__ . '/blueprints/cheatsheet_info.yml',
     ],
+  
     // get the translations from all files (must be php files) in "./translations"
     'translations' => A::keyBy(A::map(
       Dir::read(__DIR__ . '/translations'),
-        fn($file) => A::merge(
-          ['lang' => F::name($file),],
-          Yaml::decode(Data::read(__DIR__ . '/translations/' . $file)))
-                                      ), 'lang'),
+      fn($file) => A::merge(
+        ['lang' => F::name($file),],
+        Yaml::decode(Data::read(__DIR__ . '/translations/' . $file))
+      )
+    ), 'lang'),
+  
     'areas' => [
       'helpsection' => function () {
         return [
@@ -216,5 +223,6 @@ Kirby::plugin(
         ]; // return
       }
     ]
+  
   ]
 );
